@@ -30,10 +30,11 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@1&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@1&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@1&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/fx.css">
 </head>
 <body>
 
@@ -73,9 +74,9 @@
     </div>
 
     <div class="hero__grain" aria-hidden="true"></div>
+    <div class="hero__hud" aria-hidden="true"><span>ƒ/2.8</span><span>1/250</span><span>ISO 100</span><span class="hero__hud-rec">● 24 MM</span></div>
 
     <div class="hero__content">
-      <p class="hero__eyebrow reveal-up"><span class="dot"></span>Fotógrafa profesional · Buenos Aires, Argentina</p>
       <h1 class="hero__title">
         <span class="reveal-line"><span>Retratos con</span></span>
         <span class="reveal-line"><span>presencia,</span></span>
@@ -109,136 +110,93 @@
     </div>
   </section>
 
-  <div class="marquee">
-    <div class="marquee__track">
-      <span>Retrato editorial</span><span class="marquee__sep">·</span>
-      <span>Arquitectura &amp; interiores</span><span class="marquee__sep">·</span>
-      <span>Dirección de arte</span><span class="marquee__sep">·</span>
-      <span>Backstage &amp; making of</span><span class="marquee__sep">·</span>
-      <span>Retrato editorial</span><span class="marquee__sep">·</span>
-      <span>Arquitectura &amp; interiores</span><span class="marquee__sep">·</span>
-      <span>Dirección de arte</span><span class="marquee__sep">·</span>
-      <span>Backstage &amp; making of</span><span class="marquee__sep">·</span>
-    </div>
-  </div>
-
-  <section class="work" id="trabajos">
-    <div class="section-head reveal-up">
-      <p class="kicker">Trabajos seleccionados</p>
-      <h2>Una selección de proyectos recientes</h2>
-      <p class="section-desc">Cada trabajo empieza con la misma pregunta: qué quiere decir esta marca, este espacio o esta persona. La luz y el encuadre vienen después.</p>
-    </div>
-
-    <div class="work__grid">
-      <div class="work-card work-card--lg reveal-up" data-lightbox="0">
-        <div class="work-card__media">
-          <img src="assets/img/trabajo-arquitectura.jpg" alt="Fachada de piedra travertino con galería de columnas y espejo de agua, luz de atardecer" loading="lazy" decoding="async">
-        </div>
-        <div class="work-card__info">
-          <span class="work-card__tag">Arquitectura</span>
-          <h3>Casa Travertino</h3>
-          <p>Sesión de arquitectura para un estudio de diseño, foco en materialidad y luz natural.</p>
-        </div>
+  <section class="work wall" id="trabajos" aria-labelledby="wallTitle">
+    <div class="wall__pin">
+      <div class="wall__canvas" id="wallCanvas">
+        <figure class="work-card print print--land" data-lightbox="0" data-exif="ƒ/8|1/125|ISO 100" style="--x:50.0vw;--y:50.0vh;--h:40vh;--r:-1.2deg">
+          <div class="work-card__media"><img src="assets/img/trabajo-arquitectura.jpg" alt="Fachada de piedra travertino con galería de columnas y espejo de agua, luz de atardecer" decoding="async"></div>
+          <figcaption class="work-card__info"><span class="work-card__tag">Arquitectura</span><h3>Casa Travertino</h3><p>Sesión de arquitectura para un estudio de diseño, foco en materialidad y luz natural.</p></figcaption>
+          <i class="tape tape--l"></i><i class="tape tape--r"></i>
+          <span class="print__no">01</span>
+        </figure>
+        <figure class="work-card print" data-lightbox="1" data-exif="ƒ/4|1/160|ISO 200" style="--x:79.5vw;--y:50.2vh;--h:56vh;--r:1.6deg">
+          <div class="work-card__media"><img src="assets/img/retrato-estudio.jpg" alt="Retrato de estudio con luz suave y fondo neutro" decoding="async"></div>
+          <figcaption class="work-card__info"><span class="work-card__tag">Retrato</span><h3>Serie Estudio</h3><p>Retratos corporativos para perfiles profesionales y equipos de trabajo.</p></figcaption>
+          <i class="tape tape--l"></i><i class="tape tape--r"></i>
+          <span class="print__no">02</span>
+        </figure>
+        <figure class="work-card print" data-lightbox="2" data-exif="ƒ/2.8|1/500|ISO 100" style="--x:95.0vw;--y:83.4vh;--h:56vh;--r:-2deg">
+          <div class="work-card__media"><img src="assets/img/hero-editorial.jpg" alt="Retrato editorial al aire libre con viento y luz dorada" decoding="async"></div>
+          <figcaption class="work-card__info"><span class="work-card__tag">Editorial</span><h3>Serie Horizonte</h3><p>Producción editorial en exteriores para una marca de indumentaria natural.</p></figcaption>
+          <i class="tape tape--l"></i><i class="tape tape--r"></i>
+          <span class="print__no">03</span>
+        </figure>
+        <figure class="work-card print" data-lightbox="3" data-exif="ƒ/2|1/800|ISO 100" style="--x:129.5vw;--y:73.6vh;--h:56vh;--r:1.1deg">
+          <div class="work-card__media"><img src="assets/img/trabajo-retrato-viento.jpg" alt="Retrato de mujer con el pelo al viento, luz cálida de atardecer junto al agua" decoding="async"></div>
+          <figcaption class="work-card__info"><span class="work-card__tag">Retrato</span><h3>Serie Viento</h3><p>Retrato editorial en exteriores, con luz de atardecer y dirección de arte minimalista.</p></figcaption>
+          <i class="tape tape--l"></i><i class="tape tape--r"></i>
+          <span class="print__no">04</span>
+        </figure>
+        <figure class="work-card print print--land" data-lightbox="4" data-exif="ƒ/11|1/60|ISO 100" style="--x:148.0vw;--y:108.8vh;--h:40vh;--r:-1.4deg">
+          <div class="work-card__media"><img src="assets/img/trabajo-villa-egeo.jpg" alt="Villa de piedra travertino frente al mar, con galería en sombra y pileta al atardecer" decoding="async"></div>
+          <figcaption class="work-card__info"><span class="work-card__tag">Arquitectura</span><h3>Villa Egeo</h3><p>Producción arquitectónica en una villa de piedra travertino, para un estudio de diseño mediterráneo.</p></figcaption>
+          <i class="tape tape--l"></i><i class="tape tape--r"></i>
+          <span class="print__no">05</span>
+        </figure>
+        <figure class="work-card print" data-lightbox="5" data-exif="ƒ/5.6|1/50|ISO 160" style="--x:182.5vw;--y:101.0vh;--h:56vh;--r:2deg">
+          <div class="work-card__media"><img src="assets/img/trabajo-bodegon-ambar.jpg" alt="Bodegón de un perfume junto a una vasija de cerámica y una hoja de palma seca" decoding="async"></div>
+          <figcaption class="work-card__info"><span class="work-card__tag">Editorial</span><h3>Bodegón en Luz Natural</h3><p>Fotografía de producto y still life con luz natural para el lanzamiento de una fragancia.</p></figcaption>
+          <i class="tape tape--l"></i><i class="tape tape--r"></i>
+          <span class="print__no">06</span>
+        </figure>
+        <figure class="work-card print" data-lightbox="6" data-exif="ƒ/6.3|1/40|ISO 200" style="--x:198.0vw;--y:132.2vh;--h:56vh;--r:-1deg">
+          <div class="work-card__media"><img src="assets/img/trabajo-interior-calma.jpg" alt="Interior con sillón de lino, cortinas de gasa y luz de atardecer filtrada" decoding="async"></div>
+          <figcaption class="work-card__info"><span class="work-card__tag">Arquitectura</span><h3>Interior Serie Calma</h3><p>Cobertura de interiorismo para un estudio de diseño, foco en texturas naturales y luz filtrada.</p></figcaption>
+          <i class="tape tape--l"></i><i class="tape tape--r"></i>
+          <span class="print__no">07</span>
+        </figure>
+        <figure class="work-card print print--land" data-lightbox="7" data-exif="ƒ/9|1/250|ISO 100" style="--x:232.5vw;--y:124.4vh;--h:40vh;--r:1.5deg">
+          <div class="work-card__media"><img src="assets/img/trabajo-ruta-costera.jpg" alt="Camino costero sinuoso entre acantilados, luz dorada de atardecer sobre el mar" decoding="async"></div>
+          <figcaption class="work-card__info"><span class="work-card__tag">Editorial</span><h3>Ruta al Amanecer</h3><p>Editorial de paisaje sobre la costa, parte de una producción para una marca de indumentaria outdoor.</p></figcaption>
+          <i class="tape tape--l"></i><i class="tape tape--r"></i>
+          <span class="print__no">08</span>
+        </figure>
+        <figure class="work-card print print--land" data-lightbox="8" data-exif="ƒ/8|1/200|ISO 100" style="--x:251.0vw;--y:155.6vh;--h:40vh;--r:-1.8deg">
+          <div class="work-card__media"><img src="assets/img/trabajo-dunas.jpg" alt="Dunas de arena con huellas de pisadas, luz dorada de atardecer sobre el mar" decoding="async"></div>
+          <figcaption class="work-card__info"><span class="work-card__tag">Editorial</span><h3>Dunas al Atardecer</h3><p>Producción de paisaje costero para una editorial de viajes, luz dorada y composición minimal.</p></figcaption>
+          <i class="tape tape--l"></i><i class="tape tape--r"></i>
+          <span class="print__no">09</span>
+        </figure>
+        <figure class="work-card print" data-lightbox="9" data-exif="ƒ/3.2|1/100|ISO 400" style="--x:279.5vw;--y:159.8vh;--h:56vh;--r:1deg">
+          <div class="work-card__media"><img src="assets/img/sobre-mi-camara.jpg" alt="Fotógrafa revisando tomas en su escritorio, con cámara e impresiones" decoding="async"></div>
+          <figcaption class="work-card__info"><span class="work-card__tag">Backstage</span><h3>Detrás de cámara</h3><p>Proceso de selección y edición de una producción de paisaje.</p></figcaption>
+          <i class="tape tape--l"></i><i class="tape tape--r"></i>
+          <span class="print__no">10</span>
+        </figure>
+        <div class="sheet" aria-hidden="true" style="--x:58vw;--y:128vh;--r:-4deg"><div class="sheet__grid"><img src="assets/img/trabajo-arquitectura.jpg" alt="" loading="lazy"><img src="assets/img/retrato-estudio.jpg" alt="" loading="lazy"><img src="assets/img/hero-editorial.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-retrato-viento.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-villa-egeo.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-bodegon-ambar.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-interior-calma.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-ruta-costera.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-dunas.jpg" alt="" loading="lazy"><img src="assets/img/sobre-mi-camara.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-arquitectura.jpg" alt="" loading="lazy"><img src="assets/img/retrato-estudio.jpg" alt="" loading="lazy"></div><span>HOJA 01 · RETRATOS</span></div>
+        <div class="sheet" aria-hidden="true" style="--x:176vw;--y:36vh;--r:3deg"><div class="sheet__grid"><img src="assets/img/trabajo-retrato-viento.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-villa-egeo.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-bodegon-ambar.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-interior-calma.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-ruta-costera.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-dunas.jpg" alt="" loading="lazy"><img src="assets/img/sobre-mi-camara.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-arquitectura.jpg" alt="" loading="lazy"><img src="assets/img/retrato-estudio.jpg" alt="" loading="lazy"><img src="assets/img/hero-editorial.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-retrato-viento.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-villa-egeo.jpg" alt="" loading="lazy"></div><span>HOJA 02 · LUGARES</span></div>
+        <div class="sheet" aria-hidden="true" style="--x:214vw;--y:168vh;--r:-2deg"><div class="sheet__grid"><img src="assets/img/trabajo-interior-calma.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-ruta-costera.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-dunas.jpg" alt="" loading="lazy"><img src="assets/img/sobre-mi-camara.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-arquitectura.jpg" alt="" loading="lazy"><img src="assets/img/retrato-estudio.jpg" alt="" loading="lazy"><img src="assets/img/hero-editorial.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-retrato-viento.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-villa-egeo.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-bodegon-ambar.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-interior-calma.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-ruta-costera.jpg" alt="" loading="lazy"></div><span>HOJA 03 · LUZ NATURAL</span></div>
+        <div class="sheet" aria-hidden="true" style="--x:26vw;--y:24vh;--r:2.4deg"><div class="sheet__grid"><img src="assets/img/trabajo-dunas.jpg" alt="" loading="lazy"><img src="assets/img/sobre-mi-camara.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-arquitectura.jpg" alt="" loading="lazy"><img src="assets/img/retrato-estudio.jpg" alt="" loading="lazy"><img src="assets/img/hero-editorial.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-retrato-viento.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-villa-egeo.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-bodegon-ambar.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-interior-calma.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-ruta-costera.jpg" alt="" loading="lazy"><img src="assets/img/trabajo-dunas.jpg" alt="" loading="lazy"><img src="assets/img/sobre-mi-camara.jpg" alt="" loading="lazy"></div><span>HOJA 00 · PRUEBAS</span></div>
+        <p class="note" aria-hidden="true" style="--x:40vw;--y:78vh;--r:-3deg">Luz natural,<br>nada de flash.</p>
+        <p class="note" aria-hidden="true" style="--x:118vw;--y:22vh;--r:2deg">Buenos Aires<br>-<br>2014 → hoy</p>
+        <p class="note" aria-hidden="true" style="--x:196vw;--y:98vh;--r:-2deg">Primero la luz,<br>después el encuadre.</p>
+        <p class="note" aria-hidden="true" style="--x:262vw;--y:70vh;--r:3deg">Escribime:<br>hola@martinaduarte.com.ar</p>
       </div>
 
-      <div class="work-card work-card--square reveal-up" data-lightbox="1">
-        <div class="work-card__media">
-          <img src="assets/img/retrato-estudio.jpg" alt="Retrato de estudio con luz suave y fondo neutro" loading="lazy" decoding="async">
-        </div>
-        <div class="work-card__info">
-          <span class="work-card__tag">Retrato</span>
-          <h3>Serie Estudio</h3>
-          <p>Retratos corporativos para perfiles profesionales y equipos de trabajo.</p>
-        </div>
+      <div class="wall__title"><p class="kicker">Trabajos seleccionados</p><h2 id="wallTitle">El muro del <em class="italic">estudio</em></h2></div>
+
+      <div class="vfinder" aria-hidden="true">
+        <i class="vf vf--tl"></i><i class="vf vf--tr"></i><i class="vf vf--bl"></i><i class="vf vf--br"></i>
+        <i class="vfinder__cross"></i>
+        <span class="vfinder__af" id="wallAF">AF</span>
       </div>
 
-      <div class="work-card work-card--tall reveal-up" data-lightbox="2">
-        <div class="work-card__media">
-          <img src="assets/img/hero-editorial.jpg" alt="Retrato editorial al aire libre con viento y luz dorada" loading="lazy" decoding="async">
-        </div>
-        <div class="work-card__info">
-          <span class="work-card__tag">Editorial</span>
-          <h3>Serie Horizonte</h3>
-          <p>Producción editorial en exteriores para una marca de indumentaria natural.</p>
-        </div>
+      <div class="wall__hud" aria-live="polite">
+        <p class="wall__no"><b id="wallNum">01</b><span>/ 10</span></p>
+        <p class="wall__name"><span id="wallTag">Arquitectura</span><strong id="wallTitleNow">Casa Travertino</strong></p>
+        <p class="wall__exif" id="wallExif"><span>ƒ/8</span><span>1/125</span><span>ISO 100</span></p>
       </div>
-
-      <div class="work-card work-card--tall reveal-up" data-lightbox="3">
-        <div class="work-card__media">
-          <img src="assets/img/trabajo-retrato-viento.jpg" alt="Retrato de mujer con el pelo al viento, luz cálida de atardecer junto al agua" loading="lazy" decoding="async">
-        </div>
-        <div class="work-card__info">
-          <span class="work-card__tag">Retrato</span>
-          <h3>Serie Viento</h3>
-          <p>Retrato editorial en exteriores, con luz de atardecer y dirección de arte minimalista.</p>
-        </div>
-      </div>
-
-      <div class="work-card work-card--lg reveal-up" data-lightbox="4">
-        <div class="work-card__media">
-          <img src="assets/img/trabajo-villa-egeo.jpg" alt="Villa de piedra travertino frente al mar, con galería en sombra y pileta al atardecer" loading="lazy" decoding="async">
-        </div>
-        <div class="work-card__info">
-          <span class="work-card__tag">Arquitectura</span>
-          <h3>Villa Egeo</h3>
-          <p>Producción arquitectónica en una villa de piedra travertino, para un estudio de diseño mediterráneo.</p>
-        </div>
-      </div>
-
-      <div class="work-card work-card--wide reveal-up" data-lightbox="5">
-        <div class="work-card__media">
-          <img src="assets/img/trabajo-bodegon-ambar.jpg" alt="Bodegón de un perfume junto a una vasija de cerámica y una hoja de palma seca" loading="lazy" decoding="async">
-        </div>
-        <div class="work-card__info">
-          <span class="work-card__tag">Editorial</span>
-          <h3>Bodegón en Luz Natural</h3>
-          <p>Fotografía de producto y still life con luz natural para el lanzamiento de una fragancia.</p>
-        </div>
-      </div>
-
-      <div class="work-card work-card--tall reveal-up" data-lightbox="6">
-        <div class="work-card__media">
-          <img src="assets/img/trabajo-interior-calma.jpg" alt="Interior con sillón de lino, cortinas de gasa y luz de atardecer filtrada" loading="lazy" decoding="async">
-        </div>
-        <div class="work-card__info">
-          <span class="work-card__tag">Arquitectura</span>
-          <h3>Interior Serie Calma</h3>
-          <p>Cobertura de interiorismo para un estudio de diseño, foco en texturas naturales y luz filtrada.</p>
-        </div>
-      </div>
-
-      <div class="work-card work-card--wide reveal-up" data-lightbox="7">
-        <div class="work-card__media">
-          <img src="assets/img/trabajo-ruta-costera.jpg" alt="Camino costero sinuoso entre acantilados, luz dorada de atardecer sobre el mar" loading="lazy" decoding="async">
-        </div>
-        <div class="work-card__info">
-          <span class="work-card__tag">Editorial</span>
-          <h3>Ruta al Amanecer</h3>
-          <p>Editorial de paisaje sobre la costa, parte de una producción para una marca de indumentaria outdoor.</p>
-        </div>
-      </div>
-
-      <div class="work-card work-card--square reveal-up" data-lightbox="8">
-        <div class="work-card__media">
-          <img src="assets/img/trabajo-dunas.jpg" alt="Dunas de arena con huellas de pisadas, luz dorada de atardecer sobre el mar" loading="lazy" decoding="async">
-        </div>
-        <div class="work-card__info">
-          <span class="work-card__tag">Editorial</span>
-          <h3>Dunas al Atardecer</h3>
-          <p>Producción de paisaje costero para una editorial de viajes, luz dorada y composición minimal.</p>
-        </div>
-      </div>
-
-      <div class="work-card work-card--square reveal-up" data-lightbox="9">
-        <div class="work-card__media">
-          <img src="assets/img/sobre-mi-camara.jpg" alt="Fotógrafa revisando tomas en su escritorio, con cámara e impresiones" loading="lazy" decoding="async">
-        </div>
-        <div class="work-card__info">
-          <span class="work-card__tag">Backstage</span>
-          <h3>Detrás de cámara</h3>
-          <p>Proceso de selección y edición de una producción de paisaje.</p>
-        </div>
-      </div>
+      <p class="wall__tip">Scrolleá para recorrer el muro · clic en una foto para verla grande</p>
     </div>
   </section>
 
@@ -272,31 +230,29 @@
     </div>
   </section>
 
-  <section class="process">
-    <div class="section-head reveal-up">
-      <p class="kicker">Cómo trabajo</p>
-      <h2>De la idea a la entrega final</h2>
-    </div>
-    <div class="process__grid">
-      <div class="process__step reveal-up">
-        <span class="process__num">01</span>
-        <h3>Brief y referencias</h3>
-        <p>Charlamos sobre el objetivo de la sesión, el tono visual y las referencias que te representan.</p>
-      </div>
-      <div class="process__step reveal-up">
-        <span class="process__num">02</span>
-        <h3>Locación y luz</h3>
-        <p>Elijo la locación, el horario y el equipo según la luz natural disponible ese día.</p>
-      </div>
-      <div class="process__step reveal-up">
-        <span class="process__num">03</span>
-        <h3>Producción</h3>
-        <p>El día de la sesión dirijo cada toma para que el resultado se sienta natural, no forzado.</p>
-      </div>
-      <div class="process__step reveal-up">
-        <span class="process__num">04</span>
-        <h3>Selección y entrega</h3>
-        <p>Selecciono, edito y entrego en alta resolución, con una preview online para revisar juntas.</p>
+  <section class="process steps" id="proceso" aria-labelledby="procTitle">
+    <div class="steps__pin">
+      <div class="steps__grid">
+        <div class="steps__copy">
+          <p class="kicker">Cómo trabajo</p>
+          <h2 id="procTitle">De la idea a la <em class="italic">entrega final</em></h2>
+          <ol class="steps__list" id="procList">
+            <li class="is-on"><b>01</b><div><h3>Brief y referencias</h3><p>Charlamos sobre el objetivo de la sesión, el tono visual y las referencias que te representan.</p></div></li>
+            <li><b>02</b><div><h3>Locación y luz</h3><p>Elijo la locación, el horario y el equipo según la luz natural disponible ese día.</p></div></li>
+            <li><b>03</b><div><h3>Producción</h3><p>El día de la sesión dirijo cada toma para que el resultado se sienta natural, no forzado.</p></div></li>
+            <li><b>04</b><div><h3>Selección y entrega</h3><p>Selecciono, edito y entrego en alta resolución, con una preview online para revisar juntas.</p></div></li>
+          </ol>
+        </div>
+        <div class="steps__stage" aria-hidden="true">
+          <div class="steps__frame">
+            <img class="is-on" src="assets/img/retrato-estudio.jpg" alt="" width="1122" height="1402" loading="lazy">
+            <img src="assets/img/trabajo-ruta-costera.jpg" alt="" width="1536" height="1024" loading="lazy">
+            <img src="assets/img/trabajo-retrato-viento.jpg" alt="" width="1122" height="1402" loading="lazy">
+            <img src="assets/img/sobre-mi-camara.jpg" alt="" width="1122" height="1402" loading="lazy">
+            <i class="vf vf--tl"></i><i class="vf vf--tr"></i><i class="vf vf--bl"></i><i class="vf vf--br"></i>
+            <span class="steps__hud"><b id="procNum">01</b> / 04</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -471,5 +427,6 @@
 <div class="toast" id="toast"></div>
 
 <script src="assets/js/script.js"></script>
+<script src="assets/js/fx.js" defer></script>
 </body>
 </html>

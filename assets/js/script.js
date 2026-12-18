@@ -268,7 +268,7 @@ function initLightbox() {
     const item = items[current];
     imgEl.src = item.src;
     imgEl.alt = item.alt;
-    captionEl.textContent = item.desc ? `${item.title} — ${item.desc}` : item.title;
+    captionEl.textContent = item.desc ? `${item.title} - ${item.desc}` : item.title;
   };
 
   const open = (index) => {
