@@ -373,3 +373,16 @@ h1, h2, h3, .hero__title, .hero__stat-num, .loader__mono, .nav__brand { letter-s
 .contact__list li { gap: clamp(14px, 1.6vw, 22px); }
 .contact__social { gap: clamp(20px, 2.4vw, 34px); }
 @media (min-width: 901px) and (max-height: 700px) { .contact__desc { display: none; } .contact__list { margin-top: clamp(20px, 4vh, 34px); } }
+@media (max-width: 900px) { .hero__hud { display: none; } main > section { min-height: 100svh; } }
+/* celular: el hero entero (foto, texto y datos) en una pantalla */
+@media (max-width: 900px) and (min-height: 560px) {
+  .hero { height: 100svh; min-height: 560px; overflow: hidden; }
+  .hero__media { height: auto; flex: 1 1 0; min-height: 0; }
+  .hero__content { padding-top: 1.6svh; padding-bottom: 0; }
+  .hero__title { font-size: min(8.4vw, 4.4svh); }
+  .hero__desc { font-size: min(3.6vw, 1.75svh); line-height: 1.45; margin: 1svh 0 1.4svh; }
+  .hero .btn { padding: 10px 16px; min-height: 0; }
+  .hero__stats { grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 0; padding: 1.2svh 14px; }
+  .hero__stats * { font-size: min(2.6vw, 1.5svh); line-height: 1.25; margin: 0; }
+  .hero__stats [data-count], .hero__stats strong { font-size: min(6vw, 3svh); }
+}
